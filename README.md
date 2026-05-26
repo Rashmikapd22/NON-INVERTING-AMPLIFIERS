@@ -42,9 +42,13 @@ Non-inverting amplifier:
 <img width="459" height="341" alt="image" src="https://github.com/user-attachments/assets/d7c90647-e012-4cef-978c-6ab6e9509d90" />
 
 ## TABULATION:
+<img width="1280" height="767" alt="image" src="https://github.com/user-attachments/assets/2a98aea7-e36b-418a-b833-64f0b56b17da" />
+<img width="1280" height="661" alt="image" src="https://github.com/user-attachments/assets/c14ba732-62da-4af1-9bd2-71914d6f4d8d" />
+
 
 
 ## GRAPH:
 
+<img width="1011" height="1280" alt="image" src="https://github.com/user-attachments/assets/b5ee88b1-185e-4f01-88ba-e829e7db5b99" />
 
 ## RESULT:
