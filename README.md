@@ -10,7 +10,7 @@ Op-amp in open-loop configuration has a very few application because of its enor
 1. Inverting amplifier.
 2. Non-inverting amplifier.
 3. Differential amplifier.
-The entire configuration can be operated with either AC or DC input.
+The entire configuration can be operated with either AC or DC input.x
 
 ## NON - INVERTING AMPLIFIER:
 If signal is applied to the non-inverting input terminal of op-amp without inverting the input signal such a circuit is called non-inverting amplifier. Here the output is feedback to the inverting input terminal. The phase shift of input signal does not occur in non-inverting terminal.
