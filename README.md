@@ -42,9 +42,14 @@ Non-inverting amplifier:
 <img width="459" height="341" alt="image" src="https://github.com/user-attachments/assets/d7c90647-e012-4cef-978c-6ab6e9509d90" />
 
 ## TABULATION:
+<img width="1280" height="767" alt="image" src="https://github.com/user-attachments/assets/ba8061a9-45f1-49ca-9e36-e881660a66f9" />
 
+<img width="1280" height="661" alt="image" src="https://github.com/user-attachments/assets/90e0482f-95a5-439d-be9e-cad6dd06a91d" />
 
 ## GRAPH:
+<img width="1011" height="1280" alt="image" src="https://github.com/user-attachments/assets/28f536ef-255c-4025-aadd-169cb4991ba7" />
 
 
 ## RESULT:
+Thus, the non-inverting amplifiers are designed and successfully tested using Op-Amp IC741
+
